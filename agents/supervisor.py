@@ -1,17 +1,11 @@
 
-import os
-from dotenv import load_dotenv
 from groq import Groq
+from agents.groq_config import get_groq_client, GROQ_MODEL
 
-# Load environment variables
-load_dotenv()
+# Initialize Groq using the shared configuration
+client = get_groq_client()
+MODEL = GROQ_MODEL
 
-# Initialize Groq client
-client = Groq(
-    api_key=os.getenv("GROQ_API_KEY")
-)
-
-MODEL = os.getenv("GROQ_MODEL")
 
 
 def supervisor_agent(user_request: str):

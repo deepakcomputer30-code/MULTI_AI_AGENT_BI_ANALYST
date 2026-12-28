@@ -7,3 +7,9 @@ __pycache__/
 reports/*
 data/uploads/*
 .vscode/
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+*.pyc

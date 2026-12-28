@@ -1,22 +1,18 @@
 
-import os
 import sqlite3
 import pandas as pd
 
 from pathlib import Path
-from dotenv import load_dotenv
 from groq import Groq
+from agents.groq_config import get_groq_client, GROQ_MODEL
 
-load_dotenv()
-
-client = Groq(
-    api_key=os.getenv("GROQ_API_KEY")
-)
-
-MODEL = os.getenv("GROQ_MODEL")
+# Initialize Groq using the shared configuration
+client = get_groq_client()
+MODEL = GROQ_MODEL
 
 DATA_PATH = Path("data/sample_sales.csv")
 DB_PATH = Path("data/sales.db")
+
 
 
 

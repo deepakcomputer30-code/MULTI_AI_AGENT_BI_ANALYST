@@ -1,24 +1,13 @@
-
 import os
 import json
 import pandas as pd
 
 from pathlib import Path
-from dotenv import load_dotenv
-from groq import Groq
+from agents.groq_config import get_groq_client, GROQ_MODEL
 
-load_dotenv()
-
-API_KEY = os.getenv("GROQ_API_KEY")
-MODEL = os.getenv("GROQ_MODEL")
-
-if not API_KEY:
-    raise ValueError("GROQ_API_KEY is missing from .env")
-
-if not MODEL:
-    raise ValueError("GROQ_MODEL is missing from .env")
-
-client = Groq(api_key=API_KEY)
+# Initialize Groq using the shared configuration
+client = get_groq_client()
+MODEL = GROQ_MODEL
 
 
 def report_writer_agent(file_path):
