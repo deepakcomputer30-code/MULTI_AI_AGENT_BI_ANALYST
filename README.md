@@ -85,3 +85,7 @@ This application is intended for deployment on Streamlit Community Cloud.
 ## Disclaimer
 
 This is a portfolio and demonstration project. Validate analytical results before using them for business decisions.
+
+## 🚀 Live Project Demo
+
+[Click here to explore the Multi-Agent AI BI Analyst](https://multiaagentbianalyst-kqb8liazsfqfspv8v3mxm.streamlit.app)
